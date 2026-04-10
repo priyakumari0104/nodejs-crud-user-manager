@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>User Manager</title>
+<link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+
+<div class="container">
+<a href="/">go to home page</a>
+<h2>All User</h2>
+
+<div class="cards">
+
+<% users.forEach(function(user){ %>
+
+<div class="card">
+
+<img src="<%= user.image %>"/>
+
+<h3><%= user.name %></h3>
+<p><%= user.email %></p>
+
+<div class="card-buttons">
+<a  class="update" href="/update/<%= user._id %>">Update</a>
+<a class="delete" href="/delete/<%= user._id %>">Delete</a>
+</div>
+
+</div>
+
+<% }) %>
+
+</div>
+
+
+
+</div>
+
+</body>
+</html>

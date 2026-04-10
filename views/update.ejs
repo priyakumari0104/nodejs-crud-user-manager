@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>User Manager</title>
+<link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Update User</h2>
+<div>
+<a href="/users">View All Users</a>
+
+</div>
+<form class="form" action="/update/<%= updatedusers._id %>" method="POST"  >
+<input type="text"  name= "name"placeholder="Enter Name" value="<%= updatedusers.name %>">
+<input type="email" name="email" placeholder="Enter Email" value="<%= updatedusers.email%>">
+<input type="text" name="image" placeholder="Image URL" value="<%= updatedusers.image%>">
+
+<button>UpdateUser</button>
+</form>
+
+</div>
+
+</body>
+</html>
